@@ -1,0 +1,3 @@
+Clean URL self-check
+HTML pages: 10
+Broken root-absolute asset references: None
